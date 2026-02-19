@@ -5,7 +5,17 @@
   "projects": {
     "E-commerce": {
       "projectType": "application",
-      "schematics": {},
+      "schematics": {
+          "@schematics/angular:component": {
+              "type": "component"
+            },
+            "@schematics/angular:interface": {
+              "type": "interface"
+            },
+            "@schematics/angular:service": {
+              "type": "service"
+            }
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -88,5 +98,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "71d6ea2f-f850-46a8-8638-cdc7357c93b5"
   }
 }
